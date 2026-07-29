@@ -17,7 +17,7 @@ jobs:
         uses: xu-cheng/latex-action@v3
         with:
           root_file: main.tex
-          args: -outdir=build -interaction=nonstopmode -file-line-error
+          args: -interaction=nonstopmode -file-line-error -output-directory=build
 
       - name: Upload PDF artifact
         uses: actions/upload-artifact@v4
