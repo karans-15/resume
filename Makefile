@@ -1,15 +1,17 @@
 # Resume build automation
 # Usage:
-#   make pdf              Build PDF to build/main.pdf
-#   make export DATE=2026-07   Snapshot PDF to exports/2026-07/
-#   make clean            Remove LaTeX auxiliary files
-#   make setup            Install local LaTeX toolchain (macOS)
+#   make pdf                        Build PDF to build/main.pdf
+#   make export DATE=2026-07-30     Snapshot PDF to exports/
+#   make clean                      Remove LaTeX auxiliary files
+#   make setup                      Install local LaTeX toolchain (macOS)
 
-TEX      := main
-OUTDIR   := build
-LATEXMK  := latexmk
-PDF      := $(OUTDIR)/$(TEX).pdf
-DATE     ?=
+TEX          := main
+OUTDIR       := build
+LATEXMK      := latexmk
+PDF          := $(OUTDIR)/$(TEX).pdf
+DATE         ?=
+RESUME_NAME  := karan-shah-resume
+EXPORT_PDF   := exports/$(RESUME_NAME)-$(DATE).pdf
 
 .PHONY: pdf clean distclean export setup
 
@@ -27,11 +29,11 @@ distclean:
 
 export: pdf
 ifndef DATE
-	$(error DATE is required. Example: make export DATE=2026-07)
+	$(error DATE is required. Example: make export DATE=2026-07-30)
 endif
-	@mkdir -p exports/$(DATE)
-	cp $(PDF) exports/$(DATE)/karan-shah-resume.pdf
-	@echo "Exported: exports/$(DATE)/karan-shah-resume.pdf"
+	@mkdir -p exports
+	cp $(PDF) $(EXPORT_PDF)
+	@echo "Exported: $(EXPORT_PDF)"
 
 setup:
 	./scripts/setup-latex.sh

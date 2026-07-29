@@ -11,8 +11,7 @@ Single-source LaTeX resume with versioned PDF exports and automated builds.
 ├── Makefile                 # Build, export, and setup targets
 ├── scripts/setup-latex.sh   # One-time macOS LaTeX toolchain setup
 ├── exports/                 # Dated PDF snapshots (audit trail)
-│   └── YYYY-MM/
-│       └── karan-shah-resume.pdf
+│   └── karan-shah-resume-YYYY-MM-DD.pdf
 ├── build/                   # Generated PDF and aux files (gitignored)
 └── private/                 # Local-only files (gitignored)
 ```
@@ -23,8 +22,8 @@ Single-source LaTeX resume with versioned PDF exports and automated builds.
 |----------|------------|---------|
 | Source file | `main.tex` | Always the live draft |
 | Build output | `build/main.pdf` | Ephemeral compile output |
-| Exported PDF | `exports/YYYY-MM/karan-shah-resume.pdf` | ISO year-month folder |
-| Git tag (optional) | `export/YYYY-MM` | Tag when archiving a snapshot |
+| Exported PDF | `exports/karan-shah-resume-YYYY-MM-DD.pdf` | Flat file with ISO date |
+| Git tag (optional) | `export/YYYY-MM-DD` | Tag when archiving a snapshot |
 | Commit messages | Imperative, scoped | `Update Atlassian experience for Jul 2026` |
 
 ## Workflow
@@ -52,13 +51,13 @@ Or in Cursor: save `main.tex` (auto-build) or `Cmd+Option+B`.
 When you are happy with a resume version:
 
 ```bash
-make export DATE=2026-07
-git add main.tex exports/2026-07/
-git commit -m "Export resume snapshot for 2026-07"
-git tag export/2026-07
+make export DATE=2026-07-30
+git add main.tex exports/karan-shah-resume-2026-07-30.pdf
+git commit -m "Export resume snapshot for 2026-07-30"
+git tag export/2026-07-30
 ```
 
-For job applications, copy from `exports/YYYY-MM/karan-shah-resume.pdf` or rename locally as needed.
+Use `YYYY-MM-01` when the exact day is unknown. For job applications, copy from `exports/` or rename locally as needed.
 
 ## Private files
 
