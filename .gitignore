@@ -1,0 +1,23 @@
+# LaTeX build artifacts
+build/
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.bbl
+*.blg
+*.toc
+*.lof
+*.lot
+
+# macOS
+.DS_Store
+
+# Local-only documents (performance reviews, etc.)
+private/*
+!private/.gitkeep
+
+# Loose PDFs at repo root (use exports/ instead)
+/*.pdf

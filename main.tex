@@ -1,0 +1,274 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[dvipsnames]{xcolor}
+\definecolor{myblue}{rgb}{0, 0, 0.5}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\usepackage{graphicx}
+\setlength{\multicolsep}{-3pt}
+\setlength{\columnsep}{15pt}
+\setlength{\columnseprule}{0.2pt}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-0.9in}
+\addtolength{\textheight}{1.5in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\footnotesize{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\classesList}[4]{
+    \item\small{
+        {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      {\small#3} & {\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{1.0\textwidth}{l@{\extracolsep{\fill}}r}
+      {\small#1} & {\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape Karan Shah} \\ \vspace{5pt}
+    \href{https://wa.me/919819100663}{\reflectbox{\faPhone} \underline{\textcolor{myblue}{\footnotesize+91-9819100663}}} ~
+    \href{mailto:karannshah00@gmail.com}{\faEnvelope\ \underline{\textcolor{myblue}{\footnotesize karannshah00@gmail.com}}} ~ 
+    \href{https://www.linkedin.com/in/karans-15/}{\faLinkedin\ \underline{\textcolor{myblue}{\footnotesize linkedin.com/in/karans-15}}}  ~
+    \href{https://www.github.com/karans-15}{\faGithub\ \underline{\textcolor{myblue}{\footnotesize github.com/karans-15}}}
+    \vspace{-8pt}
+\end{center}
+
+%------Summary-------
+% \section{Summary}
+%     \begin{itemize}[leftmargin=0.15in, label={}]
+%     \small{\item{
+%     {Software Engineer at Uber with 3+ years of experience specializing in Backend engineering and scalable systems, with additional expertise in Full-Stack Development and GenAI. Proven track record of delivering impactful projects, mentoring engineers, and building high-performance, reliable solutions across teams and platforms.} }}
+%     \end{itemize}
+%  \vspace{-16pt}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Birla Institute of Technology and Science (BITS), Pilani, Goa Campus}{Aug 2018 - June 2023}
+      {B.E. Computer Science; M.Sc. Chemistry (Dual Degree) | CGPA - 8.96}{Goa, India}
+  \resumeSubHeadingListEnd
+
+%-----------PROGRAMMING SKILLS-----------
+% \section{Technical Skills}
+%  \begin{itemize}[leftmargin=0.15in, label={}]
+%     \small{\item{
+%      \textbf{Languages}{: Golang, C++, JavaScript, Typescript, Python, Java, C, HTML/CSS, SQL} \\
+%      \textbf{Technologies/Frameworks}{: Prompt Engineering, Git, MySQL, MongoDB, PostgreSQL, React, Redux, Fusion.js, Baseweb, GraphQL, gRPC, TChannel, REST, Bootstrap, Flask, Docker, Jinja, NumPy, Pandas, Scikit-Learn} \\
+%     }}
+%  \end{itemize}
+%  \vspace{-16pt}
+
+
+\section{Technical Skills}
+\begin{multicols}{3}
+    
+    \normalsize\textbf{Backend Engineering}\\ 
+    \footnotesize{Golang, Python, C++, Java, SQL, GoFx, FastAPI, REST, gRPC, TChannel, Kafka,
+MySQL, MongoDB, PostgreSQL}
+    
+    \columnbreak
+    \normalsize\textbf{Generative AI}\\
+    \footnotesize{Prompt Engineering, RAG, VectorDB, OpenSearch, FAISS, OpenCV, LangChain, LangGraph, TensorFlow}
+    
+    \columnbreak
+    \normalsize\textbf{Frontend Engineering}\\
+    \footnotesize{TypeScript, JavaScript, HTML/CSS, React, Redux, Fusion.js, BaseWeb, GraphQL, Bootstrap}
+\end{multicols}
+\vspace{-4pt}
+
+ 
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+  \resumeSubheading
+      {Atlassian}{Remote}
+      {Software Engineer II} {Aug 2025 - Present}
+      \resumeItemListStart
+        \resumeItem{Built a generic, \textbf{config-driven Slack Notification System} in Atlassian’s Feature Flag service; later adopted by multiple teams}
+        \resumeItem{Improved issue label suggestions via AI re-ranking using semantic + user personalization, achieving \textbf{~80\% top-1 accuracy.}}
+        \resumeItem{\textbf{Reduced alert noise by 90\%} by identifying \& fixing root-cause issues and creating dashboards for alerting \& observability.}
+      \resumeItemListEnd
+      % \vspace{-10pt}
+    \resumeSubheading
+      {Uber}{Bangalore, India}
+      {Software Engineer II} {Sept 2024 - Aug 2025}
+      \vspace{-5pt}
+    \resumeItemListStart
+        \resumeItem{Architected GenAI content validation platform with hybrid RAG capabilities serving use cases like Brand, Legal, Image and Contextual validations, processing \textbf{150K+ templates} and reducing critical defects \textbf{from 6\% to 1\%}}
+        \resumeItem{Optimized LLM architecture achieving \textbf{86\% cost reduction} and \textbf{17pp improvement} in false positives through architecture redesign and benchmarked 10+ architectures via a custom evaluation pipeline.}
+        \resumeItem{Built prompt testing framework for daily LLM evals and feedback mechanism, resolving \textbf{25+ issues} across \textbf{3.5K+ data points}.}
+        \resumeItem{Built gRPC-based Kafka consumer for data archival pipelines, contributing to \textbf{\$500K annual cost savings}.}
+        \resumeItem{Gave talks on GenAI Content Validation at \href{https://pages.beamery.com/uber/page/uber-gen-ai-meetup-2025}{\textcolor{myblue}{Uber GenAI Meetup 2025}}, and mentored 3+ engineers to scale adoption and impact.}
+    \resumeItemListEnd
+      \resumeSubSubheading
+      {Software Engineer I} {June 2023 - Aug 2024}
+      \resumeItemListStart
+        \resumeItem{Designed a scalable Go translation library handling \textbf{300K QPS} at \textbf{sub-10ms latencies}, saving \textbf{8+ weeks} dev time per client.}
+        \resumeItem{Led zero-downtime migration from legacy database to MySQL, resulting in \textbf{3× lower latency} and \textbf{90\% lesser server errors}}
+        \resumeItem{Optimized API performance by implementing pagination to reduce \textbf{p99} latencies from \textbf{10s} to \textbf{0.5s} for internal endpoints.}
+      \resumeItemListEnd
+      \resumeSubSubheading
+      {Software Engineering Intern} {July 2022 - June 2023}
+      \resumeItemListStart
+        \resumeItem{\textbf{Conceptualized and launched} an analytics service to visualize the performance, impact, and issues in user communications.}
+        \resumeItem{Created an admin debugging dashboard to \textbf{reduce turnaround time} for support queries and \textbf{improve system visibility}.} 
+        \resumeItem{Streamlined onboarding new metric sources with a new UI, reducing setup time from \textbf{hours to minutes}.}
+      \resumeItemListEnd
+    \vspace{2pt}
+    \resumeSubheading
+      {GFactors}{Remote}
+      {Full-stack Development Intern} {Oct 2021 - June 2022}
+      \resumeItemListStart
+        \resumeItem{Built a \textbf{data annotation and tagging tool} with backend APIs (MongoDB, PostgreSQL) to support NLP model training.}
+        \resumeItem{Implemented and containerized \textbf{NLP models} (NER, text classification, sentiment analysis) using Docker for online inference.}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Jar (ChangeJar)}{Remote}
+      {Data Science Intern}{Nov 2021 - Jan 2022}
+      \resumeItemListStart
+        \resumeItem{Worked on \textbf{variable creation} and \textbf{user profiling} from Raw SMS data using various Supervised and Unsupervised algorithms.}
+    \resumeItemListEnd
+    \vspace{2pt}
+    \resumeSubheading
+      {Infosys Summer of Ideas} {Remote}
+      {Team Lead}{Aug 2020 - Sept 2020}
+      \resumeItemListStart
+        \resumeItem{Selected among \textbf{800 of 200,000} candidates; led my team to the finals by \textbf{building ML models} to detect malicious URLs.}
+    \resumeItemListEnd    
+  \resumeSubHeadingListEnd
+\vspace{-14pt}
+
+%-----------PROJECTS-----------
+\vspace{2pt}
+\section{Projects}
+    \vspace{-5pt}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Lane Boundary detection for autonomous driving cars} $|$ \emph{Python, Tensorflow, C++, OpenCV}}{Aug 2021 - Nov 2021}
+          \resumeItemListStart
+            \resumeItem{Implemented and trained an \textbf{ERFNet-based semantic segmentation model} for lane boundary detection using TensorFlow.}
+            \resumeItem{Built an \textbf{OpenCV annotation and visualization tool} to label datasets, generate synthetic data, and validate predictions.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+    \resumeSubHeadingListEnd
+
+\vspace{1pt}
+%-----------LEADERSHIP / SCHOLARSHIP---------------
+\section{Leadership / Scholarships}
+    \vspace{-5pt}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Speaker at \href{https://pages.beamery.com/uber/page/uber-gen-ai-meetup-2025}{\textcolor{myblue}{Uber GenAI Meetup 2025}}}}{April 2025}
+          \vspace{-30pt}
+      \resumeProjectHeading
+          {\textbf{MCN Scholarship - BITS Pilani Goa Campus, Top 3\%}}{Aug 2018 - June 2023}
+          \vspace{-30pt}
+      \resumeProjectHeading
+          {\textbf{INSPIRE Scholarship - DST - Govt. of India, {Top 1\%} in HSC Board Examination}}{Aug 2018 - June 2023}
+          \vspace{-30pt}
+      \resumeProjectHeading
+          {\textbf{Course Mentor for Object Oriented Programming (CS F213) - CSIS, BITS Goa}}{Aug 2021 - Dec 2021}
+          \vspace{-30pt}
+          
+    \resumeSubHeadingListEnd
+            
+
+
+\end{document}
