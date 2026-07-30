@@ -13,16 +13,16 @@ export const stories: Story[] = [
       "Issue creation is slow and incomplete. Teams leave labels, parents, and priority blank. Shipping AI suggestions without guardrails risks noisy, wrong recommendations at tenant scale.",
     approach: [
       "Shadow-tested predictions across 40+ experiments on a 250M+ session base before any user-facing launch",
-      "Built reusable field prediction + re-ranking (behavioural, similarity, semantic) adopted by Triage Agent",
+      "Shipped proactive Jira AI Suggestions and reused the same field prediction + re-ranking in the reactive Jira Triage Agent",
       "Set per-field launch thresholds from analytics — accuracy first, then rollout to 50% of AI-enabled tenants",
     ],
     outcome:
-      "Live suggestions with ~60% acceptance and ~25pp higher field completion. Patent filing in progress on the prediction + shadow decision system.",
+      "Proactive AI Suggestions at ~60% acceptance with ~25pp higher field completion; reactive Jira Triage Agent at ~90% acceptance. Patent filing in progress on the prediction + shadow decision system.",
     metrics: [
       { value: "250M+", label: "sessions shadowed" },
-      { value: "60%", label: "acceptance" },
+      { value: "60%", label: "acceptance · proactive Suggestions" },
       { value: "80%", label: "shadow accuracy" },
-      { value: "90%", label: "Triage Agent reuse" },
+      { value: "90%", label: "acceptance · reactive Triage" },
     ],
     stack: ["Re-ranking", "LLM", "Analytics", "Jira"],
   },
