@@ -8,8 +8,9 @@ export const profile: Profile = {
   repoUrl: "https://github.com/karans-15/resume",
   links: [
     { label: "Email", href: "mailto:karannshah00@gmail.com" },
+    { label: "WhatsApp", href: "https://wa.me/919819100663" },
+    { label: "Call", href: "tel:+919819100663" },
     { label: "LinkedIn", href: "https://www.linkedin.com/in/karans-15/" },
     { label: "GitHub", href: "https://github.com/karans-15" },
-    { label: "Phone", href: "https://wa.me/919819100663" },
   ],
 };

@@ -71,19 +71,21 @@ export function Hero() {
         >
           Download resume
         </a>
-        {profile.links
-          .filter((l) => ["LinkedIn", "GitHub"].includes(l.label))
-          .map((link) => (
+        {profile.links.map((link) => {
+          const external = link.href.startsWith("http");
+          return (
             <a
               key={link.label}
               href={link.href}
-              target="_blank"
-              rel="noopener noreferrer"
+              {...(external
+                ? { target: "_blank", rel: "noopener noreferrer" }
+                : {})}
               className="text-sm text-[var(--color-faint)] transition hover:text-[var(--color-text)]"
             >
               {link.label}
             </a>
-          ))}
+          );
+        })}
       </motion.div>
 
       <motion.div
