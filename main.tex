@@ -96,11 +96,11 @@
     \end{tabular*}\vspace{-7pt}
 }
 
-\newcommand{\resumeProjectHeading}[2]{
+\newcommand{\resumeAwardEntry}[3]{
     \item
-    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
-      \small#1 & \textbf{\small #2}\\
-    \end{tabular*}\vspace{-7pt}
+    \begin{tabular*}{1.001\textwidth}[t]{@{}>{\raggedright\arraybackslash}p{0.15\textwidth}@{\hskip 0.05in}>{\raggedright\arraybackslash}p{0.65\textwidth}@{\extracolsep{\fill}}r@{}}
+      \if\relax\detokenize{#1}\relax\else{\small\scshape\textbf{#1}}\fi & #2 & \textbf{\footnotesize #3}\\
+    \end{tabular*}\vspace{-9pt}
 }
 
 \newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
@@ -160,16 +160,15 @@
 \begin{multicols}{3}
     
     \normalsize\textbf{Backend Engineering}\\ 
-    \footnotesize{Golang, Python, C++, Java, SQL, GoFx, FastAPI, REST, gRPC, TChannel, Kafka,
-MySQL, MongoDB, PostgreSQL}
+    \footnotesize{Golang, Python, C++, Java, SQL, GoFx, FastAPI, REST, gRPC, GraphQL, TChannel, Kafka, Docker, MySQL, MongoDB, PostgreSQL}
     
     \columnbreak
-    \normalsize\textbf{Generative AI}\\
-    \footnotesize{Prompt Engineering, RAG, VectorDB, OpenSearch, FAISS, OpenCV, LangChain, LangGraph, TensorFlow}
+    \normalsize\textbf{AI / ML Engineering}\\
+    \footnotesize{Prompt Engineering, RAG, LLM Evals, Agentic Workflows, Re-ranking, VectorDB, OpenSearch, FAISS, OpenCV, LangChain, LangGraph, TensorFlow}
     
     \columnbreak
     \normalsize\textbf{Frontend Engineering}\\
-    \footnotesize{TypeScript, JavaScript, HTML/CSS, React, Redux, Fusion.js, BaseWeb, GraphQL, Bootstrap}
+    \footnotesize{TypeScript, JavaScript, HTML/CSS, React, Redux, Relay, Fusion.js, BaseWeb, GraphQL, Bootstrap}
 \end{multicols}
 \vspace{-4pt}
 
@@ -181,9 +180,12 @@ MySQL, MongoDB, PostgreSQL}
       {Atlassian}{Remote}
       {Software Engineer II} {Aug 2025 - Present}
       \resumeItemListStart
-        \resumeItem{Built a generic, \textbf{config-driven Slack Notification System} in Atlassian’s Feature Flag service; later adopted by multiple teams}
-        \resumeItem{Improved issue label suggestions via AI re-ranking using semantic + user personalization, achieving \textbf{~80\% top-1 accuracy.}}
-        \resumeItem{\textbf{Reduced alert noise by 90\%} by identifying \& fixing root-cause issues and creating dashboards for alerting \& observability.}
+        \resumeItem{Launched AI Suggested Fields in Jira to \textbf{50\% of AI-enabled tenants}, achieving \textbf{60\% suggestion acceptance} and \textbf{25pp higher field completion} across labels, parent, priority, and related fields; patent application in progress.}
+        \resumeItem{Owned an analytics-led decision system to validate AI Suggested Fields through \textbf{40+ shadow experiments} across a \textbf{250M+ session base}, reaching \textbf{80\% prediction accuracy} and guiding per-field launch thresholds before rollout.}
+        \resumeItem{Architected a reusable field prediction and re-ranking service adopted as-is by the Jira Triage Agent at \textbf{90\% acceptance}.}
+        \resumeItem{Built an agentic DoS (Developer on Support) agent from hackathon to funded production, winning People's Choice at AI Accelerathon and reaching \textbf{1,000+ daily invocations} across engineers' on-call workflows.}
+        \resumeItem{Built a config-driven, self-serve Notification Platform in Atlassian's Feature Flag service to automate rollout and experiment change notifications, replacing fragmented team-specific alerts and scaling adoption to \textbf{100+ teams} with \textbf{40K monthly notifications}.}
+        \resumeItem{Reduced alert noise by \textbf{98\%} by identifying \& fixing root-cause issues and creating dashboards for alerting \& observability.}
       \resumeItemListEnd
       % \vspace{-10pt}
     \resumeSubheading
@@ -211,7 +213,6 @@ MySQL, MongoDB, PostgreSQL}
         \resumeItem{Created an admin debugging dashboard to \textbf{reduce turnaround time} for support queries and \textbf{improve system visibility}.} 
         \resumeItem{Streamlined onboarding new metric sources with a new UI, reducing setup time from \textbf{hours to minutes}.}
       \resumeItemListEnd
-    \vspace{2pt}
     \resumeSubheading
       {GFactors}{Remote}
       {Full-stack Development Intern} {Oct 2021 - June 2022}
@@ -225,48 +226,29 @@ MySQL, MongoDB, PostgreSQL}
       \resumeItemListStart
         \resumeItem{Worked on \textbf{variable creation} and \textbf{user profiling} from Raw SMS data using various Supervised and Unsupervised algorithms.}
     \resumeItemListEnd
-    \vspace{2pt}
     \resumeSubheading
       {Infosys Summer of Ideas} {Remote}
       {Team Lead}{Aug 2020 - Sept 2020}
       \resumeItemListStart
         \resumeItem{Selected among \textbf{800 of 200,000} candidates; led my team to the finals by \textbf{building ML models} to detect malicious URLs.}
-    \resumeItemListEnd    
+    \resumeItemListEnd
+    \vspace{1pt}
   \resumeSubHeadingListEnd
-\vspace{-14pt}
+\vspace{-8pt}
 
-%-----------PROJECTS-----------
-\vspace{2pt}
-\section{Projects}
-    \vspace{-5pt}
+%-----------LEADERSHIP & AWARDS---------------
+\section{Leadership \& Awards}
+    \vspace{-6pt}
     \resumeSubHeadingListStart
-      \resumeProjectHeading
-          {\textbf{Lane Boundary detection for autonomous driving cars} $|$ \emph{Python, Tensorflow, C++, OpenCV}}{Aug 2021 - Nov 2021}
-          \resumeItemListStart
-            \resumeItem{Implemented and trained an \textbf{ERFNet-based semantic segmentation model} for lane boundary detection using TensorFlow.}
-            \resumeItem{Built an \textbf{OpenCV annotation and visualization tool} to label datasets, generate synthetic data, and validate predictions.}
-          \resumeItemListEnd
-          \vspace{-13pt}
-    \resumeSubHeadingListEnd
-
-\vspace{1pt}
-%-----------LEADERSHIP / SCHOLARSHIP---------------
-\section{Leadership / Scholarships}
-    \vspace{-5pt}
-    \resumeSubHeadingListStart
-      \resumeProjectHeading
-          {\textbf{Speaker at \href{https://pages.beamery.com/uber/page/uber-gen-ai-meetup-2025}{\textcolor{myblue}{Uber GenAI Meetup 2025}}}}{April 2025}
-          \vspace{-30pt}
-      \resumeProjectHeading
-          {\textbf{MCN Scholarship - BITS Pilani Goa Campus, Top 3\%}}{Aug 2018 - June 2023}
-          \vspace{-30pt}
-      \resumeProjectHeading
-          {\textbf{INSPIRE Scholarship - DST - Govt. of India, {Top 1\%} in HSC Board Examination}}{Aug 2018 - June 2023}
-          \vspace{-30pt}
-      \resumeProjectHeading
-          {\textbf{Course Mentor for Object Oriented Programming (CS F213) - CSIS, BITS Goa}}{Aug 2021 - Dec 2021}
-          \vspace{-30pt}
-          
+      \resumeAwardEntry{Atlassian}{\footnotesize\textbf{Patent in-progress, AI Suggested Fields \& Shadow Analytics Decision~System}}{June 2026}
+          \vspace{-26pt}
+      \resumeAwardEntry{Atlassian}{\footnotesize\textbf{People's Choice Award, AI Accelerathon}}{May 2026}
+          \vspace{-26pt}
+      \resumeAwardEntry{Uber}{\footnotesize\textbf{Speaker at \href{https://pages.beamery.com/uber/page/uber-gen-ai-meetup-2025}{\textcolor{myblue}{Uber GenAI Meetup 2025}}}}{April 2025}
+          \vspace{-26pt}
+      \resumeAwardEntry{BITS~Goa}{\footnotesize\textbf{MCN (Top 3\%) \& INSPIRE (Top 1\%)}}{Aug 2018 - June 2023}
+          \vspace{-26pt}
+      \resumeAwardEntry{BITS~Goa}{\footnotesize\textbf{Course Mentor, CS F213 (OOP)}}{Aug 2021 - Dec 2021}
     \resumeSubHeadingListEnd
             
 
