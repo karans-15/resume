@@ -28,6 +28,3 @@ web/.next/
 web/content-drafts/
 .vercel
 .env*
-
-# Source headshot lives at repo root; site uses web/public/profile.jpg
-/profile-pic.jpg

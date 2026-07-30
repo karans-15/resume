@@ -2,7 +2,7 @@ import type { Profile } from "./types";
 
 export const profile: Profile = {
   name: "Karan Shah",
-  tagline: "Software Engineer · Applied AI & Backend",
+  tagline: "Software Engineer · Gen AI & Backend",
   bio: "Ten deep-dives from Atlassian AI, Uber GenAI & systems, and campus research — click through problems, approaches, and outcomes.",
   lastUpdated: "July 2026",
   avatar: "/profile.jpg",
