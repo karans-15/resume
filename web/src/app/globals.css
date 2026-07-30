@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-fraunces), ui-serif, Georgia, serif;
+  --color-bg: #07070a;
+  --color-bg-elevated: #0e0e14;
+  --color-panel: #12121a;
+  --color-border: #1e1e2a;
+  --color-border-hover: #2e2e3d;
+  --color-text: #f4f4f5;
+  --color-muted: #a0a0b0;
+  --color-faint: #6b6b7b;
+  --color-accent: #5eead4;
+  --color-accent-2: #fbbf24;
+  --color-accent-dim: rgba(94, 234, 212, 0.1);
+  --color-warm-dim: rgba(251, 191, 36, 0.08);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-bg);
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -30%, rgba(94, 234, 212, 0.09), transparent),
+    radial-gradient(ellipse 50% 40% at 100% 50%, rgba(251, 191, 36, 0.04), transparent),
+    linear-gradient(rgba(30, 30, 42, 0.4) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(30, 30, 42, 0.4) 1px, transparent 1px);
+  background-size: auto, auto, 48px 48px, 48px 48px;
+  color: var(--color-text);
+  min-height: 100vh;
+}
+
+::selection {
+  background: var(--color-accent-dim);
+  color: var(--color-text);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.panel {
+  background: var(--color-panel);
+  border: 1px solid var(--color-border);
+}
+
+.panel:hover {
+  border-color: var(--color-border-hover);
+}

@@ -1,0 +1,10 @@
+import type { Metric } from "./types";
+
+export const impactMetrics: Metric[] = [
+  { value: "250M+", label: "Sessions shadowed", context: "Jira AI fields", storyId: "jira-ai-fields" },
+  { value: "86%", label: "LLM cost cut", context: "Uber GenAI", storyId: "uber-genai-validation" },
+  { value: "300K", label: "QPS", context: "Go translation lib", storyId: "go-translation-lib" },
+  { value: "$500K", label: "Archival savings", context: "Kafka pipelines", storyId: "archival-savings" },
+  { value: "100+", label: "Teams on notifs", context: "Feature flags", storyId: "notification-platform" },
+  { value: "1K+", label: "Daily agent uses", context: "DoS agent", storyId: "dos-agent" },
+];

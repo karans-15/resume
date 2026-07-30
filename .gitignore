@@ -21,3 +21,8 @@ private/*
 
 # Loose PDFs at repo root (use exports/ instead)
 /*.pdf
+
+# Next.js profile site
+web/node_modules/
+web/.next/
+web/content-drafts/

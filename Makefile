@@ -13,7 +13,7 @@ DATE         ?=
 RESUME_NAME  := karan-shah-resume
 EXPORT_PDF   := exports/$(RESUME_NAME)-$(DATE).pdf
 
-.PHONY: pdf clean distclean export setup
+.PHONY: pdf clean distclean export setup web-resume web-dev web-build
 
 pdf: $(PDF)
 
@@ -37,3 +37,17 @@ endif
 
 setup:
 	./scripts/setup-latex.sh
+
+# Profile site (web/)
+web-resume:
+ifndef DATE
+	$(error DATE is required. Example: make web-resume DATE=2026-07-30)
+endif
+	cp exports/$(RESUME_NAME)-$(DATE).pdf web/public/resume.pdf
+	@echo "Updated: web/public/resume.pdf"
+
+web-dev:
+	cd web && npm run dev
+
+web-build:
+	cd web && npm run build

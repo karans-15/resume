@@ -1,0 +1,57 @@
+import type { SkillCategory } from "./types";
+
+export const skills: SkillCategory[] = [
+  {
+    name: "Backend Engineering",
+    items: [
+      "Golang",
+      "Python",
+      "C++",
+      "Java",
+      "SQL",
+      "GoFx",
+      "FastAPI",
+      "REST",
+      "gRPC",
+      "GraphQL",
+      "TChannel",
+      "Kafka",
+      "Docker",
+      "MySQL",
+      "MongoDB",
+      "PostgreSQL",
+    ],
+  },
+  {
+    name: "AI / ML Engineering",
+    items: [
+      "Prompt Engineering",
+      "RAG",
+      "LLM Evals",
+      "Agentic Workflows",
+      "Re-ranking",
+      "VectorDB",
+      "OpenSearch",
+      "FAISS",
+      "OpenCV",
+      "LangChain",
+      "LangGraph",
+      "TensorFlow",
+    ],
+  },
+  {
+    name: "Frontend Engineering",
+    items: [
+      "TypeScript",
+      "JavaScript",
+      "HTML/CSS",
+      "React",
+      "Redux",
+      "Relay",
+      "Fusion.js",
+      "BaseWeb",
+      "GraphQL",
+      "Bootstrap",
+    ],
+  },
+];

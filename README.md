@@ -12,6 +12,9 @@ Single-source LaTeX resume with versioned PDF exports and automated builds.
 ├── scripts/setup-latex.sh   # One-time macOS LaTeX toolchain setup
 ├── exports/                 # Dated PDF snapshots (audit trail)
 │   └── karan-shah-resume-YYYY-MM-DD.pdf
+├── web/                     # Profile site (Next.js, deploy to Vercel)
+│   ├── public/resume.pdf    # Latest PDF for download button only
+│   └── src/data/            # Profile content (incremental)
 ├── build/                   # Generated PDF and aux files (gitignored)
 └── private/                 # Local-only files (gitignored)
 ```
@@ -66,3 +69,46 @@ Do **not** commit performance reviews, offer letters, or other sensitive documen
 ## CI
 
 GitHub Actions builds `main.tex` on every push to `main` and uploads the PDF as a workflow artifact.
+
+## Web profile (`web/`)
+
+Visual **resume++** site — richer than the 1-page PDF, with expandable experience and room for project writeups. Content lives in `web/src/data/*.ts` (not copied from PDFs).
+
+### Local dev
+
+```bash
+cd web && npm install   # first time
+make web-dev            # or: cd web && npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000).
+
+### Refresh resume download
+
+After exporting a new PDF:
+
+```bash
+make web-resume DATE=2026-07-30
+```
+
+### Deploy to Vercel (free)
+
+1. Import [karans-15/resume](https://github.com/karans-15/resume) on [vercel.com](https://vercel.com).
+2. Set **Root Directory** to `web`.
+3. Enable **Web Analytics** in project settings.
+4. Deploy — Vercel builds on every push to `main`.
+
+### Adding content
+
+Edit files in `web/src/data/`:
+
+| File | Contents |
+|------|----------|
+| `profile.ts` | Name, tagline, bio, links |
+| `experience.ts` | Roles and bullets |
+| `skills.ts` | Skill categories |
+| `projects.ts` | Project archive (empty placeholder for now) |
+| `education.ts` | Education |
+| `awards.ts` | Leadership & awards |
+
+Optional: run `scripts/extract-resume-pdfs.sh` to draft text from `exports/` into `web/content-drafts/` (gitignored) — never publish raw PDF text directly.
