@@ -16,6 +16,7 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://karan-shah.vercel.app"),
   title: "Karan Shah — Applied AI & Backend",
   description:
     "Software Engineer building production AI systems at Atlassian and Uber. Evals, platforms, and measurable impact.",
@@ -24,6 +25,7 @@ export const metadata: Metadata = {
     description:
       "Software Engineer · Applied AI & Backend. Production AI systems at Atlassian and Uber.",
     type: "website",
+    images: [{ url: "/profile.jpg", width: 642, height: 720, alt: "Karan Shah" }],
   },
 };
 

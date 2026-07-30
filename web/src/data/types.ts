@@ -84,6 +84,8 @@ export type Profile = {
   tagline: string;
   bio: string;
   lastUpdated: string;
+  /** Public path under /public, e.g. /profile.jpg */
+  avatar: string;
   links: { label: string; href: string }[];
   repoUrl: string;
 };

@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { profile } from "@/data/profile";
 
@@ -18,8 +19,27 @@ export function Hero() {
       <div className="pointer-events-none absolute top-24 right-8 h-48 w-48 rounded-full bg-[var(--color-accent)]/5 blur-3xl" />
       <div className="pointer-events-none absolute bottom-20 left-4 h-40 w-40 rounded-full bg-[var(--color-accent-2)]/5 blur-3xl" />
 
-      <motion.p
+      <motion.div
         custom={0}
+        variants={fade}
+        initial="hidden"
+        animate="show"
+        className="mb-8"
+      >
+        <div className="relative h-28 w-28 overflow-hidden rounded-full ring-2 ring-[var(--color-accent)]/40 ring-offset-4 ring-offset-[var(--color-bg)] sm:h-32 sm:w-32">
+          <Image
+            src={profile.avatar}
+            alt={profile.name}
+            fill
+            priority
+            sizes="128px"
+            className="object-cover object-[center_20%]"
+          />
+        </div>
+      </motion.div>
+
+      <motion.p
+        custom={1}
         variants={fade}
         initial="hidden"
         animate="show"
@@ -29,7 +49,7 @@ export function Hero() {
       </motion.p>
 
       <motion.h1
-        custom={1}
+        custom={2}
         variants={fade}
         initial="hidden"
         animate="show"
@@ -42,7 +62,7 @@ export function Hero() {
       </motion.h1>
 
       <motion.p
-        custom={2}
+        custom={3}
         variants={fade}
         initial="hidden"
         animate="show"
@@ -52,7 +72,7 @@ export function Hero() {
       </motion.p>
 
       <motion.div
-        custom={3}
+        custom={4}
         variants={fade}
         initial="hidden"
         animate="show"
@@ -89,7 +109,7 @@ export function Hero() {
       </motion.div>
 
       <motion.div
-        custom={4}
+        custom={5}
         variants={fade}
         initial="hidden"
         animate="show"

@@ -5,6 +5,7 @@ export const profile: Profile = {
   tagline: "Software Engineer · Applied AI & Backend",
   bio: "Ten deep-dives from Atlassian AI, Uber GenAI & systems, and campus research — click through problems, approaches, and outcomes.",
   lastUpdated: "July 2026",
+  avatar: "/profile.jpg",
   repoUrl: "https://github.com/karans-15/resume",
   links: [
     { label: "Email", href: "mailto:karannshah00@gmail.com" },
