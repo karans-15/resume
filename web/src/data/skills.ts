@@ -36,6 +36,7 @@ export const skills: SkillCategory[] = [
       "OpenCV",
       "LangChain",
       "LangGraph",
+      "MCP",
       "TensorFlow",
     ],
   },
