@@ -10,9 +10,9 @@ export const experience: Experience[] = [
     featured: true,
     tags: ["AI/ML", "Platform", "Jira"],
     highlights: [
-      "Saved $231K/year on Rovo Chat by improving tokens and cutting latency 12% via better tools and agentic-loop orchestration.",
-      "Launched proactive AI Suggested Fields in Jira at 80% acceptance, 23% faster creation, and 25pp higher field completion, once 40+ shadow experiments on 250M+ sessions hit 80% prediction accuracy; patent application in progress.",
-      "Architected a reusable field prediction and re-ranking service adopted as-is by the reactive Jira Triage Agent at 90% acceptance.",
+      "Saved $231K/year on Rovo Chat by improving token efficiency and cut latency 12% via better tools and agentic orchestration.",
+      "Launched proactive AI Suggested Fields in Jira at 80% acceptance, 23% faster creation, and 25pp higher field completion, after validating 80% accuracy in 40+ shadow experiments on 250M+ sessions; internal patent application underway.",
+      "Architected a reusable field prediction and re-ranking service adopted by the reactive Jira Triage Agent at 90% acceptance.",
       "Built an agentic DoS (Developer on Support) agent from hackathon to funded production, winning People's Choice at AI Accelerathon and reaching 1,000+ daily invocations across engineers' on-call workflows.",
       "Built a config-driven, self-serve Notification Platform in Atlassian's Feature Flag service to automate rollout and experiment change notifications, replacing fragmented team-specific alerts and scaling adoption to 100+ teams with 40K monthly notifications.",
       "Reduced alert noise by 98% by identifying & fixing root-cause issues and creating dashboards for alerting & observability.",
@@ -27,10 +27,10 @@ export const experience: Experience[] = [
     featured: true,
     tags: ["GenAI", "RAG", "Backend"],
     highlights: [
-      "Architected GenAI content validation platform with hybrid RAG capabilities serving use cases like Brand, Legal, Image and Contextual validations, processing 150K+ templates and reducing critical defects from 6% to 1%.",
-      "Optimized LLM architecture achieving 86% cost reduction and 17pp improvement in false positives through architecture redesign and benchmarked 10+ architectures via a custom evaluation pipeline.",
-      "Built prompt testing framework for daily LLM evals and feedback mechanism, resolving 25+ issues across 3.5K+ data points.",
-      "Built gRPC-based Kafka consumer for data archival pipelines, contributing to $500K annual cost savings.",
+      "Architected a GenAI content validation platform with hybrid RAG capabilities for brand, legal, image, and contextual checks, processing 150K+ templates and reducing critical defects from 6% to 1%.",
+      "Cut LLM costs 86% and false positives 17pp by redesigning the architecture and benchmarking 10+ designs via custom evals.",
+      "Built a prompt-testing framework with daily evals and a feedback loop, resolving 25+ issues across 3.5K+ data points.",
+      "Built a gRPC-based Kafka consumer for data archival pipelines, contributing to $500K annual cost savings.",
       "Gave talks on GenAI Content Validation at Uber GenAI Meetup 2025, and mentored 3+ engineers to scale adoption and impact.",
     ],
   },
@@ -43,8 +43,8 @@ export const experience: Experience[] = [
     tags: ["Golang", "Backend"],
     highlights: [
       "Designed a scalable Go translation library handling 300K QPS at sub-10ms latencies, saving 8+ weeks dev time per client.",
-      "Led zero-downtime migration from legacy database to MySQL, resulting in 3× lower latency and 90% lesser server errors.",
-      "Optimized API performance by implementing pagination to reduce p99 latencies from 10s to 0.5s for internal endpoints.",
+      "Led zero-downtime migration from legacy database to MySQL, resulting in 3× lower latency and 90% fewer server errors.",
+      "Cut p99 latency from 10s to 0.5s for internal endpoints by implementing pagination.",
     ],
   },
   {

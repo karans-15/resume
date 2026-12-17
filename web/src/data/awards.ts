@@ -3,7 +3,7 @@ import type { Award } from "./types";
 export const awards: Award[] = [
   {
     org: "Atlassian",
-    title: "Patent in-progress, AI Suggested Fields & Shadow Analytics Decision System",
+    title: "Patent (internal application in progress), AI Suggested Fields & Shadow Analytics Decision System",
     date: "June 2026",
   },
   {

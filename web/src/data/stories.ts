@@ -17,7 +17,7 @@ export const stories: Story[] = [
       "Set per-field launch thresholds from analytics — accuracy first, then full rollout across AI-enabled tenants",
     ],
     outcome:
-      "Proactive AI Suggestions at ~80% acceptance, ~23% faster time to create, and ~25pp higher field completion; reactive Jira Triage Agent at ~90% acceptance. Patent filing in progress on the prediction + shadow decision system.",
+      "Proactive AI Suggestions at ~80% acceptance, ~23% faster time to create, and ~25pp higher field completion; reactive Jira Triage Agent at ~90% acceptance. Internal patent application in progress on the prediction + shadow decision system.",
     metrics: [
       { value: "80%", label: "acceptance · proactive Suggestions" },
       { value: "23%", label: "faster time to create" },
