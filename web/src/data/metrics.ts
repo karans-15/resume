@@ -1,6 +1,7 @@
 import type { Metric } from "./types";
 
 export const impactMetrics: Metric[] = [
+  { value: "$231K", label: "Saved per year", context: "Rovo Chat", storyId: "rovo-chat-savings" },
   {
     value: "80%",
     label: "AI Suggestions acceptance",

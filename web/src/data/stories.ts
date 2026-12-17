@@ -27,6 +27,26 @@ export const stories: Story[] = [
     stack: ["Re-ranking", "LLM", "Analytics", "Jira"],
   },
   {
+    id: "rovo-chat-savings",
+    title: "Rovo Chat Efficiency",
+    company: "Atlassian",
+    period: "2025 – Present",
+    theme: "AI",
+    hook: "Fewer tokens. Faster answers. $231K back every year.",
+    problem:
+      "In an agentic chat product, inefficient tool use and orchestration add both token cost and response latency.",
+    approach: [
+      "Improved the tools available to the agent",
+      "Optimized agentic-loop orchestration to use tokens more efficiently",
+    ],
+    outcome: "Saved $231K/year on Rovo Chat while cutting latency 12%.",
+    metrics: [
+      { value: "$231K", label: "annual savings" },
+      { value: "12%", label: "lower latency" },
+    ],
+    stack: ["Agents", "LLM", "Tool Use"],
+  },
+  {
     id: "uber-genai-validation",
     title: "GenAI Content Validation",
     company: "Uber",

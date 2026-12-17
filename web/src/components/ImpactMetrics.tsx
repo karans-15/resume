@@ -5,7 +5,7 @@ import { impactMetrics } from "@/data/metrics";
 
 export function ImpactMetrics({ onSelect }: { onSelect?: (storyId: string) => void }) {
   return (
-    <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-7">
+    <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
       {impactMetrics.map((metric, i) => (
         <motion.button
           key={metric.label}
