@@ -10,7 +10,7 @@ export const experience: Experience[] = [
     featured: true,
     tags: ["AI/ML", "Platform", "Jira"],
     highlights: [
-      "Saved $231K/year on Rovo Chat by improving token efficiency and cut latency by 12% via better tools and agentic orchestration.",
+      "Saved $231K/year on Rovo Chat via token efficiency and cut latency by 12% with better tools and agentic orchestration.",
       "Launched proactive AI Suggested Fields in Jira at 80% acceptance, 23% faster creation, and 25pp higher field completion, after validating 80% accuracy in 40+ shadow experiments on 250M+ sessions; internal patent application underway.",
       "Architected a reusable field prediction and re-ranking service adopted by the reactive Jira Triage Agent at 90% acceptance.",
       "Built an agentic DoS (Developer on Support) agent from hackathon to funded production, winning People's Choice at AI Accelerathon and reaching 1,000+ daily invocations across engineers' on-call workflows.",
