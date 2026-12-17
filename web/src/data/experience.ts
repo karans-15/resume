@@ -10,8 +10,8 @@ export const experience: Experience[] = [
     featured: true,
     tags: ["AI/ML", "Platform", "Jira"],
     highlights: [
-      "Launched proactive AI Suggested Fields in Jira to 50% of AI-enabled tenants, achieving 60% suggestion acceptance and 25pp higher field completion across labels, parent, priority, and related fields; patent application in progress.",
-      "Owned an analytics-led decision system to validate AI Suggested Fields through 40+ shadow experiments across a 250M+ session base, reaching 80% prediction accuracy and guiding per-field launch thresholds before rollout.",
+      "Saved $231K/year on Rovo Chat by improving tokens and cutting latency 12% via better tools and agentic-loop orchestration.",
+      "Launched proactive AI Suggested Fields in Jira at 80% acceptance, 23% faster creation, and 25pp higher field completion, once 40+ shadow experiments on 250M+ sessions hit 80% prediction accuracy; patent application in progress.",
       "Architected a reusable field prediction and re-ranking service adopted as-is by the reactive Jira Triage Agent at 90% acceptance.",
       "Built an agentic DoS (Developer on Support) agent from hackathon to funded production, winning People's Choice at AI Accelerathon and reaching 1,000+ daily invocations across engineers' on-call workflows.",
       "Built a config-driven, self-serve Notification Platform in Atlassian's Feature Flag service to automate rollout and experiment change notifications, replacing fragmented team-specific alerts and scaling adoption to 100+ teams with 40K monthly notifications.",

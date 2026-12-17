@@ -14,14 +14,14 @@ export const stories: Story[] = [
     approach: [
       "Shadow-tested predictions across 40+ experiments on a 250M+ session base before any user-facing launch",
       "Shipped proactive Jira AI Suggestions and reused the same field prediction + re-ranking in the reactive Jira Triage Agent",
-      "Set per-field launch thresholds from analytics — accuracy first, then rollout to 50% of AI-enabled tenants",
+      "Set per-field launch thresholds from analytics — accuracy first, then full rollout across AI-enabled tenants",
     ],
     outcome:
-      "Proactive AI Suggestions at ~60% acceptance with ~25pp higher field completion; reactive Jira Triage Agent at ~90% acceptance. Patent filing in progress on the prediction + shadow decision system.",
+      "Proactive AI Suggestions at ~80% acceptance, ~23% faster time to create, and ~25pp higher field completion; reactive Jira Triage Agent at ~90% acceptance. Patent filing in progress on the prediction + shadow decision system.",
     metrics: [
-      { value: "250M+", label: "sessions shadowed" },
-      { value: "60%", label: "acceptance · proactive Suggestions" },
-      { value: "80%", label: "shadow accuracy" },
+      { value: "80%", label: "acceptance · proactive Suggestions" },
+      { value: "23%", label: "faster time to create" },
+      { value: "25pp", label: "higher field completion" },
       { value: "90%", label: "acceptance · reactive Triage" },
     ],
     stack: ["Re-ranking", "LLM", "Analytics", "Jira"],

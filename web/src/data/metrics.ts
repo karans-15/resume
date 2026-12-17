@@ -2,7 +2,7 @@ import type { Metric } from "./types";
 
 export const impactMetrics: Metric[] = [
   {
-    value: "60%",
+    value: "80%",
     label: "AI Suggestions acceptance",
     context: "Proactive · Jira",
     storyId: "jira-ai-fields",
