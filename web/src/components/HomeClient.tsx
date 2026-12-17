@@ -50,7 +50,7 @@ export function HomeClient() {
           <StoryExplorer key={storyKey} initialId={storyId} />
         </Section>
 
-        <Section id="timeline" title="Path" subtitle="2018 → now, condensed.">
+        <Section id="timeline" title="Path" subtitle="Now → 2018, condensed.">
           <CareerTimeline />
         </Section>
 
